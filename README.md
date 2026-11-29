@@ -1,4 +1,9 @@
-# Acoustica w/ adjustable "Enhanced Dialog Clarity" filters.
+> [!IMPORTANT]
+> ### This project is no longer updated. You can find my newest tools—including **AVR_CalX**, **REW2Ai**, and **REW_Renamer**—**[at this link on the AVS Forum](https://avsforum.com)**, which focuses on audio calibration for any AVR with the help of Ai.
+
+The Acoustica project was meant for receivers that are compatible with the MultiEQ app.
+
+Acoustica w/ adjustable "Enhanced Dialog Clarity" filters.
   
 Note: This beta fork is intended to behave the same as the main branch of Acoustica created by ObsessiveCompulsiveAudiophile (OCA).  However, when the "Enhanced Dialog Clarity" box is checked, it gives the user access to the EDC filter values.
 
