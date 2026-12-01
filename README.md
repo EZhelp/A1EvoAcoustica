@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> ### This project is no longer updated. You can find my newest tools—including **AVR_CalX**, **REW2Ai**, and **REW_Renamer**—**[at this link on the AVS Forum](https://avsforum.com)**, which focuses on audio calibration for any AVR with the help of Ai.
+> ### This project is no longer updated. You can find my newest tools—including **AVR_CalX**, **REW2Ai**, and **REW_Renamer**—**[at this link on the AVS Forum](https://www.avsforum.com/posts/65054257/)**, which focuses on audio calibration for any AVR with the help of Ai.
 
 The original Acoustica project by OCA was meant for receivers that are compatible with the MultEQ app.
 
